@@ -1,0 +1,7 @@
+{
+  "name": "Avatar AI Chat",
+  "description": "Generate custom AI avatars and converse with them using Gemini's text and speech capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
